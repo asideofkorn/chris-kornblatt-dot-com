@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T08:23:53.900575+00:00",
+  "generated_at": "2026-11-28T20:31:45.676544+00:00",
   "source": "California Data Exchange Center (CDEC) daily readings",
   "stations": [
     {
@@ -9,8 +9,8 @@
         "status": "ok",
         "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=SHA&SensorNums=76&dur_code=D&Start=2026-11-14&End=2026-11-29",
         "latest": {
-          "observed_at": "20261126 0000",
-          "value_cfs": 4637.0
+          "observed_at": "20261127 0000",
+          "value_cfs": 4175.0
         },
         "history": [
           {
@@ -64,6 +64,10 @@
           {
             "observed_at": "20261126 0000",
             "value_cfs": 4637.0
+          },
+          {
+            "observed_at": "20261127 0000",
+            "value_cfs": 4175.0
           }
         ]
       },
@@ -71,8 +75,8 @@
         "status": "ok",
         "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=SHA&SensorNums=23&dur_code=D&Start=2026-11-14&End=2026-11-29",
         "latest": {
-          "observed_at": "20261126 0000",
-          "value_cfs": 4637.0
+          "observed_at": "20261127 0000",
+          "value_cfs": 4042.0
         },
         "history": [
           {
@@ -126,6 +130,10 @@
           {
             "observed_at": "20261126 0000",
             "value_cfs": 4637.0
+          },
+          {
+            "observed_at": "20261127 0000",
+            "value_cfs": 4042.0
           }
         ]
       }
@@ -137,8 +145,8 @@
         "status": "ok",
         "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=ORO&SensorNums=76&dur_code=D&Start=2026-11-14&End=2026-11-29",
         "latest": {
-          "observed_at": "20261126 0000",
-          "value_cfs": 2819.0
+          "observed_at": "20261127 0000",
+          "value_cfs": 3106.0
         },
         "history": [
           {
@@ -192,6 +200,10 @@
           {
             "observed_at": "20261126 0000",
             "value_cfs": 2819.0
+          },
+          {
+            "observed_at": "20261127 0000",
+            "value_cfs": 3106.0
           }
         ]
       },
@@ -199,8 +211,8 @@
         "status": "ok",
         "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=ORO&SensorNums=23&dur_code=D&Start=2026-11-14&End=2026-11-29",
         "latest": {
-          "observed_at": "20261126 0000",
-          "value_cfs": 2332.0
+          "observed_at": "20261127 0000",
+          "value_cfs": 2356.0
         },
         "history": [
           {
@@ -254,6 +266,10 @@
           {
             "observed_at": "20261126 0000",
             "value_cfs": 2332.0
+          },
+          {
+            "observed_at": "20261127 0000",
+            "value_cfs": 2356.0
           }
         ]
       }
@@ -265,8 +281,8 @@
         "status": "ok",
         "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=FOL&SensorNums=76&dur_code=D&Start=2026-11-14&End=2026-11-29",
         "latest": {
-          "observed_at": "20261126 0000",
-          "value_cfs": 1376.0
+          "observed_at": "20261127 0000",
+          "value_cfs": 1184.0
         },
         "history": [
           {
@@ -320,6 +336,10 @@
           {
             "observed_at": "20261126 0000",
             "value_cfs": 1376.0
+          },
+          {
+            "observed_at": "20261127 0000",
+            "value_cfs": 1184.0
           }
         ]
       },
@@ -327,8 +347,8 @@
         "status": "ok",
         "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=FOL&SensorNums=23&dur_code=D&Start=2026-11-14&End=2026-11-29",
         "latest": {
-          "observed_at": "20261126 0000",
-          "value_cfs": 1402.0
+          "observed_at": "20261127 0000",
+          "value_cfs": 1382.0
         },
         "history": [
           {
@@ -382,6 +402,10 @@
           {
             "observed_at": "20261126 0000",
             "value_cfs": 1402.0
+          },
+          {
+            "observed_at": "20261127 0000",
+            "value_cfs": 1382.0
           }
         ]
       }
