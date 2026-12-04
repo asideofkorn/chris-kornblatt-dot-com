@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-03T08:10:53.298471+00:00",
+  "generated_at": "2026-12-04T07:55:37.931244+00:00",
   "source": "California Data Exchange Center (CDEC), daily sensor 15",
   "reservoirs": [
     {
       "station_id": "SHA",
       "name": "Shasta Lake",
-      "observed_at": "20261129 0000",
-      "storage_af": 2286229.0,
-      "change_1d_af": 3860,
-      "change_7d_af": 11950,
-      "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=SHA&SensorNums=15&dur_code=D&Start=2026-11-20&End=2026-12-04",
+      "observed_at": "20261202 0000",
+      "storage_af": 2321000.0,
+      "change_1d_af": 4900,
+      "change_7d_af": 40693,
+      "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=SHA&SensorNums=15&dur_code=D&Start=2026-11-21&End=2026-12-05",
       "history": [
-        {
-          "observed_at": "20261120 0000",
-          "storage_af": 2274485.0
-        },
         {
           "observed_at": "20261121 0000",
           "storage_af": 2274035.0
@@ -50,25 +46,33 @@
         {
           "observed_at": "20261129 0000",
           "storage_af": 2286229.0
+        },
+        {
+          "observed_at": "20261130 0000",
+          "storage_af": 2301100.0
+        },
+        {
+          "observed_at": "20261201 0000",
+          "storage_af": 2316100.0
+        },
+        {
+          "observed_at": "20261202 0000",
+          "storage_af": 2321000.0
         }
       ],
       "capacity_af": 4552000,
-      "percent_full": 50.22,
+      "percent_full": 50.99,
       "status": "ok"
     },
     {
       "station_id": "ORO",
       "name": "Lake Oroville",
-      "observed_at": "20261201 0000",
-      "storage_af": 1470983.0,
-      "change_1d_af": 5085,
-      "change_7d_af": 20613,
-      "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=ORO&SensorNums=15&dur_code=D&Start=2026-11-20&End=2026-12-04",
+      "observed_at": "20261202 0000",
+      "storage_af": 1474868.0,
+      "change_1d_af": 3885,
+      "change_7d_af": 23215,
+      "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=ORO&SensorNums=15&dur_code=D&Start=2026-11-21&End=2026-12-05",
       "history": [
-        {
-          "observed_at": "20261120 0000",
-          "storage_af": 1446361.0
-        },
         {
           "observed_at": "20261121 0000",
           "storage_af": 1447811.0
@@ -112,25 +116,25 @@
         {
           "observed_at": "20261201 0000",
           "storage_af": 1470983.0
+        },
+        {
+          "observed_at": "20261202 0000",
+          "storage_af": 1474868.0
         }
       ],
       "capacity_af": 3424753,
-      "percent_full": 42.95,
+      "percent_full": 43.06,
       "status": "ok"
     },
     {
       "station_id": "FOL",
       "name": "Folsom Lake",
-      "observed_at": "20261129 0000",
-      "storage_af": 374260.0,
-      "change_1d_af": 264,
-      "change_7d_af": 858,
-      "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=FOL&SensorNums=15&dur_code=D&Start=2026-11-20&End=2026-12-04",
+      "observed_at": "20261202 0000",
+      "storage_af": 380000.0,
+      "change_1d_af": 2000,
+      "change_7d_af": 5013,
+      "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=FOL&SensorNums=15&dur_code=D&Start=2026-11-21&End=2026-12-05",
       "history": [
-        {
-          "observed_at": "20261120 0000",
-          "storage_af": 370261.0
-        },
         {
           "observed_at": "20261121 0000",
           "storage_af": 372024.0
@@ -166,10 +170,22 @@
         {
           "observed_at": "20261129 0000",
           "storage_af": 374260.0
+        },
+        {
+          "observed_at": "20261130 0000",
+          "storage_af": 375300.0
+        },
+        {
+          "observed_at": "20261201 0000",
+          "storage_af": 378000.0
+        },
+        {
+          "observed_at": "20261202 0000",
+          "storage_af": 380000.0
         }
       ],
       "capacity_af": 977000,
-      "percent_full": 38.31,
+      "percent_full": 38.89,
       "status": "ok"
     }
   ]
