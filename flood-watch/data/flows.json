@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:23:04.722066+00:00",
+  "generated_at": "2026-12-05T20:51:39.702156+00:00",
   "source": "California Data Exchange Center (CDEC) daily readings",
   "stations": [
     {
@@ -137,8 +137,8 @@
         "status": "ok",
         "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=ORO&SensorNums=76&dur_code=D&Start=2026-11-21&End=2026-12-06",
         "latest": {
-          "observed_at": "20261203 0000",
-          "value_cfs": 4774.0
+          "observed_at": "20261204 0000",
+          "value_cfs": 4670.0
         },
         "history": [
           {
@@ -192,6 +192,10 @@
           {
             "observed_at": "20261203 0000",
             "value_cfs": 4774.0
+          },
+          {
+            "observed_at": "20261204 0000",
+            "value_cfs": 4670.0
           }
         ]
       },
@@ -199,8 +203,8 @@
         "status": "ok",
         "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=ORO&SensorNums=23&dur_code=D&Start=2026-11-21&End=2026-12-06",
         "latest": {
-          "observed_at": "20261203 0000",
-          "value_cfs": 2531.0
+          "observed_at": "20261204 0000",
+          "value_cfs": 2257.0
         },
         "history": [
           {
@@ -254,6 +258,10 @@
           {
             "observed_at": "20261203 0000",
             "value_cfs": 2531.0
+          },
+          {
+            "observed_at": "20261204 0000",
+            "value_cfs": 2257.0
           }
         ]
       }
