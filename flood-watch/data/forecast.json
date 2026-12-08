@@ -1,82 +1,73 @@
 {
-  "generated_at": "2026-12-07T08:53:56.737337+00:00",
-  "issued_at": "2026-12-07T07:01:30+00:00",
-  "updated_at": "2026-12-07T06:31:30+00:00",
+  "generated_at": "2026-12-08T02:32:50.209155+00:00",
+  "issued_at": "2026-12-07T21:07:19+00:00",
+  "updated_at": "2026-12-07T21:00:57+00:00",
   "location": "Sacramento, CA (representative point; not statewide)",
   "source": "National Weather Service",
   "source_url": "https://api.weather.gov/gridpoints/STO/41,68/forecast",
   "periods": [
     {
-      "name": "Tonight",
-      "start_time": "2026-12-06T23:00:00-08:00",
-      "end_time": "2026-12-07T06:00:00-08:00",
-      "temperature_f": 35,
-      "precipitation_probability_pct": 0,
-      "short_forecast": "Mostly Clear then Areas Of Frost",
-      "detailed_forecast": "Areas of frost after 2am. Mostly clear, with a low around 35. North northwest wind around 3 mph."
-    },
-    {
-      "name": "Monday",
-      "start_time": "2026-12-07T06:00:00-08:00",
+      "name": "This Afternoon",
+      "start_time": "2026-12-07T13:00:00-08:00",
       "end_time": "2026-12-07T18:00:00-08:00",
-      "temperature_f": 54,
+      "temperature_f": 55,
       "precipitation_probability_pct": 0,
-      "short_forecast": "Areas Of Frost then Sunny",
-      "detailed_forecast": "Areas of frost before 9am. Sunny. High near 54, with temperatures falling to around 49 in the afternoon. North northwest wind around 3 mph."
+      "short_forecast": "Sunny",
+      "detailed_forecast": "Sunny. High near 55, with temperatures falling to around 50 in the afternoon. North wind around 5 mph."
     },
     {
-      "name": "Monday Night",
+      "name": "Tonight",
       "start_time": "2026-12-07T18:00:00-08:00",
       "end_time": "2026-12-08T06:00:00-08:00",
       "temperature_f": 34,
       "precipitation_probability_pct": 0,
       "short_forecast": "Mostly Clear then Widespread Frost",
-      "detailed_forecast": "Widespread frost after 1am. Mostly clear, with a low around 34. North wind around 1 mph."
+      "detailed_forecast": "Widespread frost and areas of fog after 1am. Mostly clear, with a low around 34. East wind around 2 mph."
     },
     {
       "name": "Tuesday",
       "start_time": "2026-12-08T06:00:00-08:00",
       "end_time": "2026-12-08T18:00:00-08:00",
-      "temperature_f": 54,
-      "precipitation_probability_pct": 0,
-      "short_forecast": "Widespread Frost then Mostly Sunny",
-      "detailed_forecast": "Widespread frost before 9am. Mostly sunny, with a high near 54. Southeast wind around 1 mph."
+      "temperature_f": 55,
+      "precipitation_probability_pct": 1,
+      "short_forecast": "Widespread Frost then Sunny",
+      "detailed_forecast": "Widespread frost and areas of fog before 10am. Sunny. High near 55, with temperatures falling to around 51 in the afternoon. Southeast wind around 2 mph."
     },
     {
       "name": "Tuesday Night",
       "start_time": "2026-12-08T18:00:00-08:00",
       "end_time": "2026-12-09T06:00:00-08:00",
-      "temperature_f": 35,
+      "temperature_f": 36,
       "precipitation_probability_pct": 0,
-      "short_forecast": "Mostly Clear then Areas Of Frost",
-      "detailed_forecast": "Areas of frost after 2am. Mostly clear, with a low around 35. South southeast wind around 1 mph."
+      "short_forecast": "Partly Cloudy then Areas Of Frost",
+      "detailed_forecast": "Areas of frost after 2am. Partly cloudy, with a low around 36. East southeast wind around 1 mph."
     },
     {
       "name": "Wednesday",
       "start_time": "2026-12-09T06:00:00-08:00",
       "end_time": "2026-12-09T18:00:00-08:00",
-      "temperature_f": 56,
+      "temperature_f": 57,
       "precipitation_probability_pct": 0,
       "short_forecast": "Areas Of Frost then Sunny",
-      "detailed_forecast": "Areas of frost before 7am, then areas of frost and patchy fog between 7am and 8am. Sunny, with a high near 56."
+      "detailed_forecast": "Areas of frost before 8am. Sunny, with a high near 57. Northwest wind around 1 mph."
     },
     {
       "name": "Wednesday Night",
       "start_time": "2026-12-09T18:00:00-08:00",
       "end_time": "2026-12-10T06:00:00-08:00",
-      "temperature_f": 37,
+      "temperature_f": 38,
       "precipitation_probability_pct": 0,
-      "short_forecast": "Mostly Clear then Patchy Fog",
-      "detailed_forecast": "Patchy fog between 2am and 5am, then patchy frost and patchy fog. Mostly clear, with a low around 37."
+      "short_forecast": "Mostly Clear then Patchy Frost",
+      "detailed_forecast": "Patchy frost after 5am. Mostly clear, with a low around 38."
     },
     {
       "name": "Thursday",
       "start_time": "2026-12-10T06:00:00-08:00",
       "end_time": "2026-12-10T18:00:00-08:00",
       "temperature_f": 56,
-      "precipitation_probability_pct": 0,
+      "precipitation_probability_pct": 1,
       "short_forecast": "Patchy Frost then Mostly Sunny",
-      "detailed_forecast": "Patchy frost and patchy fog before 7am, then areas of fog and patchy frost between 7am and 10am. Mostly sunny, with a high near 56."
+      "detailed_forecast": "Patchy frost before 8am. Mostly sunny, with a high near 56."
     },
     {
       "name": "Thursday Night",
@@ -91,28 +82,28 @@
       "name": "Friday",
       "start_time": "2026-12-11T06:00:00-08:00",
       "end_time": "2026-12-11T18:00:00-08:00",
-      "temperature_f": 54,
-      "precipitation_probability_pct": 2,
+      "temperature_f": 55,
+      "precipitation_probability_pct": 1,
       "short_forecast": "Mostly Sunny",
-      "detailed_forecast": "Mostly sunny, with a high near 54."
+      "detailed_forecast": "Mostly sunny, with a high near 55."
     },
     {
       "name": "Friday Night",
       "start_time": "2026-12-11T18:00:00-08:00",
       "end_time": "2026-12-12T06:00:00-08:00",
-      "temperature_f": 38,
+      "temperature_f": 36,
       "precipitation_probability_pct": 0,
-      "short_forecast": "Partly Cloudy",
-      "detailed_forecast": "Partly cloudy, with a low around 38."
+      "short_forecast": "Mostly Clear",
+      "detailed_forecast": "Mostly clear, with a low around 36."
     },
     {
       "name": "Saturday",
       "start_time": "2026-12-12T06:00:00-08:00",
       "end_time": "2026-12-12T18:00:00-08:00",
-      "temperature_f": 54,
+      "temperature_f": 53,
       "precipitation_probability_pct": 0,
       "short_forecast": "Sunny",
-      "detailed_forecast": "Sunny, with a high near 54."
+      "detailed_forecast": "Sunny, with a high near 53."
     },
     {
       "name": "Saturday Night",
@@ -127,10 +118,19 @@
       "name": "Sunday",
       "start_time": "2026-12-13T06:00:00-08:00",
       "end_time": "2026-12-13T18:00:00-08:00",
-      "temperature_f": 53,
+      "temperature_f": 52,
       "precipitation_probability_pct": 0,
       "short_forecast": "Sunny",
-      "detailed_forecast": "Sunny, with a high near 53."
+      "detailed_forecast": "Sunny, with a high near 52."
+    },
+    {
+      "name": "Sunday Night",
+      "start_time": "2026-12-13T18:00:00-08:00",
+      "end_time": "2026-12-14T06:00:00-08:00",
+      "temperature_f": 36,
+      "precipitation_probability_pct": 0,
+      "short_forecast": "Mostly Clear",
+      "detailed_forecast": "Mostly clear, with a low around 36."
     }
   ]
 }
