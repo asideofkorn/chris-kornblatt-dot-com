@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T03:35:28.203679+00:00",
-  "report_date": "2026-12-08",
+  "generated_at": "2026-12-10T23:28:55.560239+00:00",
+  "report_date": "2026-12-09",
   "source_url": "https://www.spk-wc.usace.army.mil/fcgi-bin/midnight.py?days=0&report=FCR",
   "source": "USACE Sacramento District Flood Control Requirements",
   "interpretation": "Top of conservation is a maximum operating target, not total physical empty capacity.",
@@ -8,18 +8,18 @@
     "Shasta": {
       "gross_capacity_af": 4552100,
       "top_conservation_af": 3252100,
-      "actual_storage_af": 2337985,
-      "above_target_af": -914115,
-      "room_to_target_af": 914115,
+      "actual_storage_af": 2338939,
+      "above_target_af": -913161,
+      "room_to_target_af": 913161,
       "encroachment_af": 0,
       "status": "ok"
     },
     "Oroville": {
       "gross_capacity_af": 3425000,
-      "top_conservation_af": 3009829,
-      "actual_storage_af": 1483963,
-      "above_target_af": -1525866,
-      "room_to_target_af": 1525866,
+      "top_conservation_af": 3016284,
+      "actual_storage_af": 1485437,
+      "above_target_af": -1530847,
+      "room_to_target_af": 1530847,
       "encroachment_af": 0,
       "status": "ok"
     },
