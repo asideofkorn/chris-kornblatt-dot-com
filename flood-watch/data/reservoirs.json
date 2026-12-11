@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:28:53.624758+00:00",
+  "generated_at": "2026-12-11T15:04:10.621925+00:00",
   "source": "California Data Exchange Center (CDEC), daily sensor 15",
   "reservoirs": [
     {
@@ -9,12 +9,8 @@
       "storage_af": 2338939.0,
       "change_1d_af": 954,
       "change_7d_af": 17906,
-      "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=SHA&SensorNums=15&dur_code=D&Start=2026-11-27&End=2026-12-11",
+      "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=SHA&SensorNums=15&dur_code=D&Start=2026-11-28&End=2026-12-12",
       "history": [
-        {
-          "observed_at": "20261127 0000",
-          "storage_af": 2280363.0
-        },
         {
           "observed_at": "20261128 0000",
           "storage_af": 2282369.0
@@ -71,16 +67,12 @@
     {
       "station_id": "ORO",
       "name": "Lake Oroville",
-      "observed_at": "20261209 0000",
-      "storage_af": 1485437.0,
-      "change_1d_af": 1474,
-      "change_7d_af": 10569,
-      "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=ORO&SensorNums=15&dur_code=D&Start=2026-11-27&End=2026-12-11",
+      "observed_at": "20261210 0000",
+      "storage_af": 1486917.0,
+      "change_1d_af": 1480,
+      "change_7d_af": 8242,
+      "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=ORO&SensorNums=15&dur_code=D&Start=2026-11-28&End=2026-12-12",
       "history": [
-        {
-          "observed_at": "20261127 0000",
-          "storage_af": 1454394.0
-        },
         {
           "observed_at": "20261128 0000",
           "storage_af": 1455508.0
@@ -128,10 +120,14 @@
         {
           "observed_at": "20261209 0000",
           "storage_af": 1485437.0
+        },
+        {
+          "observed_at": "20261210 0000",
+          "storage_af": 1486917.0
         }
       ],
       "capacity_af": 3424753,
-      "percent_full": 43.37,
+      "percent_full": 43.42,
       "status": "ok"
     },
     {
@@ -141,12 +137,8 @@
       "storage_af": 384218.0,
       "change_1d_af": -267,
       "change_7d_af": 4207,
-      "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=FOL&SensorNums=15&dur_code=D&Start=2026-11-27&End=2026-12-11",
+      "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=FOL&SensorNums=15&dur_code=D&Start=2026-11-28&End=2026-12-12",
       "history": [
-        {
-          "observed_at": "20261127 0000",
-          "storage_af": 374525.0
-        },
         {
           "observed_at": "20261128 0000",
           "storage_af": 373996.0
