@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:48:48.518044+00:00",
+  "generated_at": "2026-12-16T21:22:13.952759+00:00",
   "source": "California Data Exchange Center (CDEC) daily readings",
   "stations": [
     {
@@ -138,7 +138,7 @@
         "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=ORO&SensorNums=76&dur_code=D&Start=2026-12-02&End=2026-12-17",
         "latest": {
           "observed_at": "20261215 0000",
-          "value_cfs": 2462.0
+          "value_cfs": 1952.0
         },
         "history": [
           {
@@ -195,7 +195,7 @@
           },
           {
             "observed_at": "20261215 0000",
-            "value_cfs": 2462.0
+            "value_cfs": 1952.0
           }
         ]
       },
@@ -204,7 +204,7 @@
         "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=ORO&SensorNums=23&dur_code=D&Start=2026-12-02&End=2026-12-17",
         "latest": {
           "observed_at": "20261215 0000",
-          "value_cfs": 2084.0
+          "value_cfs": 2376.0
         },
         "history": [
           {
@@ -261,7 +261,7 @@
           },
           {
             "observed_at": "20261215 0000",
-            "value_cfs": 2084.0
+            "value_cfs": 2376.0
           }
         ]
       }
@@ -273,8 +273,8 @@
         "status": "ok",
         "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=FOL&SensorNums=76&dur_code=D&Start=2026-12-02&End=2026-12-17",
         "latest": {
-          "observed_at": "20261214 0000",
-          "value_cfs": 834.0
+          "observed_at": "20261215 0000",
+          "value_cfs": 757.0
         },
         "history": [
           {
@@ -328,6 +328,10 @@
           {
             "observed_at": "20261214 0000",
             "value_cfs": 834.0
+          },
+          {
+            "observed_at": "20261215 0000",
+            "value_cfs": 757.0
           }
         ]
       },
@@ -335,8 +339,8 @@
         "status": "ok",
         "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=FOL&SensorNums=23&dur_code=D&Start=2026-12-02&End=2026-12-17",
         "latest": {
-          "observed_at": "20261214 0000",
-          "value_cfs": 1300.0
+          "observed_at": "20261215 0000",
+          "value_cfs": 1288.0
         },
         "history": [
           {
@@ -390,6 +394,10 @@
           {
             "observed_at": "20261214 0000",
             "value_cfs": 1300.0
+          },
+          {
+            "observed_at": "20261215 0000",
+            "value_cfs": 1288.0
           }
         ]
       }
