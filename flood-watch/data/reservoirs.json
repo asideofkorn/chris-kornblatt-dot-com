@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:58:21.254644+00:00",
+  "generated_at": "2026-12-18T22:24:45.908128+00:00",
   "source": "California Data Exchange Center (CDEC), daily sensor 15",
   "reservoirs": [
     {
@@ -137,8 +137,64 @@
     {
       "station_id": "FOL",
       "name": "Folsom Lake",
-      "status": "unavailable",
-      "error": "Remote end closed connection without response"
+      "observed_at": "20261217 0000",
+      "storage_af": 378486.0,
+      "change_1d_af": -924,
+      "change_7d_af": -5732,
+      "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=FOL&SensorNums=15&dur_code=D&Start=2026-12-05&End=2026-12-19",
+      "history": [
+        {
+          "observed_at": "20261205 0000",
+          "storage_af": 384085.0
+        },
+        {
+          "observed_at": "20261206 0000",
+          "storage_af": 384886.0
+        },
+        {
+          "observed_at": "20261207 0000",
+          "storage_af": 384686.0
+        },
+        {
+          "observed_at": "20261208 0000",
+          "storage_af": 384485.0
+        },
+        {
+          "observed_at": "20261209 0000",
+          "storage_af": 384218.0
+        },
+        {
+          "observed_at": "20261210 0000",
+          "storage_af": 383550.0
+        },
+        {
+          "observed_at": "20261211 0000",
+          "storage_af": 383016.0
+        },
+        {
+          "observed_at": "20261212 0000",
+          "storage_af": 382282.0
+        },
+        {
+          "observed_at": "20261213 0000",
+          "storage_af": 381413.0
+        },
+        {
+          "observed_at": "20261214 0000",
+          "storage_af": 380478.0
+        },
+        {
+          "observed_at": "20261216 0000",
+          "storage_af": 379410.0
+        },
+        {
+          "observed_at": "20261217 0000",
+          "storage_af": 378486.0
+        }
+      ],
+      "capacity_af": 977000,
+      "percent_full": 38.74,
+      "status": "ok"
     }
   ]
 }
