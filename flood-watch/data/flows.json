@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:24:45.974235+00:00",
+  "generated_at": "2026-12-19T05:41:43.203576+00:00",
   "source": "California Data Exchange Center (CDEC) daily readings",
   "stations": [
     {
@@ -7,16 +7,12 @@
       "name": "Shasta Lake",
       "inflow_cfs": {
         "status": "ok",
-        "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=SHA&SensorNums=76&dur_code=D&Start=2026-12-04&End=2026-12-19",
+        "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=SHA&SensorNums=76&dur_code=D&Start=2026-12-05&End=2026-12-20",
         "latest": {
           "observed_at": "20261217 0000",
           "value_cfs": 4806.0
         },
         "history": [
-          {
-            "observed_at": "20261204 0000",
-            "value_cfs": 5639.0
-          },
           {
             "observed_at": "20261205 0000",
             "value_cfs": 4640.0
@@ -69,16 +65,12 @@
       },
       "outflow_cfs": {
         "status": "ok",
-        "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=SHA&SensorNums=23&dur_code=D&Start=2026-12-04&End=2026-12-19",
+        "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=SHA&SensorNums=23&dur_code=D&Start=2026-12-05&End=2026-12-20",
         "latest": {
           "observed_at": "20261217 0000",
           "value_cfs": 4450.0
         },
         "history": [
-          {
-            "observed_at": "20261204 0000",
-            "value_cfs": 3566.0
-          },
           {
             "observed_at": "20261205 0000",
             "value_cfs": 3641.0
@@ -135,16 +127,12 @@
       "name": "Lake Oroville",
       "inflow_cfs": {
         "status": "ok",
-        "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=ORO&SensorNums=76&dur_code=D&Start=2026-12-04&End=2026-12-19",
+        "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=ORO&SensorNums=76&dur_code=D&Start=2026-12-05&End=2026-12-20",
         "latest": {
           "observed_at": "20261217 0000",
           "value_cfs": 2246.0
         },
         "history": [
-          {
-            "observed_at": "20261204 0000",
-            "value_cfs": 4670.0
-          },
           {
             "observed_at": "20261205 0000",
             "value_cfs": 3757.0
@@ -201,16 +189,12 @@
       },
       "outflow_cfs": {
         "status": "ok",
-        "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=ORO&SensorNums=23&dur_code=D&Start=2026-12-04&End=2026-12-19",
+        "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=ORO&SensorNums=23&dur_code=D&Start=2026-12-05&End=2026-12-20",
         "latest": {
           "observed_at": "20261217 0000",
           "value_cfs": 2804.0
         },
         "history": [
-          {
-            "observed_at": "20261204 0000",
-            "value_cfs": 2257.0
-          },
           {
             "observed_at": "20261205 0000",
             "value_cfs": 3355.0
@@ -271,16 +255,12 @@
       "name": "Folsom Lake",
       "inflow_cfs": {
         "status": "ok",
-        "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=FOL&SensorNums=76&dur_code=D&Start=2026-12-04&End=2026-12-19",
+        "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=FOL&SensorNums=76&dur_code=D&Start=2026-12-05&End=2026-12-20",
         "latest": {
           "observed_at": "20261217 0000",
           "value_cfs": 910.0
         },
         "history": [
-          {
-            "observed_at": "20261204 0000",
-            "value_cfs": 2452.0
-          },
           {
             "observed_at": "20261205 0000",
             "value_cfs": 1898.0
@@ -337,16 +317,12 @@
       },
       "outflow_cfs": {
         "status": "ok",
-        "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=FOL&SensorNums=23&dur_code=D&Start=2026-12-04&End=2026-12-19",
+        "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=FOL&SensorNums=23&dur_code=D&Start=2026-12-05&End=2026-12-20",
         "latest": {
           "observed_at": "20261217 0000",
           "value_cfs": 1367.0
         },
         "history": [
-          {
-            "observed_at": "20261204 0000",
-            "value_cfs": 1406.0
-          },
           {
             "observed_at": "20261205 0000",
             "value_cfs": 1320.0

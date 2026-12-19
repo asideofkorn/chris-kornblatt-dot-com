@@ -1,20 +1,11 @@
 {
-  "generated_at": "2026-12-18T22:24:48.238604+00:00",
-  "issued_at": "2026-12-18T21:44:27+00:00",
+  "generated_at": "2026-12-19T05:41:47.527197+00:00",
+  "issued_at": "2026-12-19T02:18:36+00:00",
   "updated_at": "2026-12-18T21:00:58+00:00",
   "location": "Sacramento, CA (representative point; not statewide)",
   "source": "National Weather Service",
   "source_url": "https://api.weather.gov/gridpoints/STO/41,68/forecast",
   "periods": [
-    {
-      "name": "This Afternoon",
-      "start_time": "2026-12-18T13:00:00-08:00",
-      "end_time": "2026-12-18T18:00:00-08:00",
-      "temperature_f": 55,
-      "precipitation_probability_pct": 0,
-      "short_forecast": "Partly Sunny",
-      "detailed_forecast": "Partly sunny. High near 55, with temperatures falling to around 52 in the afternoon. West wind around 1 mph."
-    },
     {
       "name": "Tonight",
       "start_time": "2026-12-18T18:00:00-08:00",
@@ -49,7 +40,7 @@
       "temperature_f": 58,
       "precipitation_probability_pct": 65,
       "short_forecast": "Light Rain Likely",
-      "detailed_forecast": "Rain likely after 10am. Mostly cloudy, with a high near 58. South wind 7 to 16 mph, with gusts as high as 31 mph. Chance of precipitation is 70%."
+      "detailed_forecast": "Rain likely after 10am. Mostly cloudy, with a high near 58. South wind 7 to 16 mph, with gusts as high as 31 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible."
     },
     {
       "name": "Sunday Night",
@@ -58,7 +49,7 @@
       "temperature_f": 37,
       "precipitation_probability_pct": 65,
       "short_forecast": "Light Rain Likely then Patchy Frost",
-      "detailed_forecast": "Rain likely before 10pm, then patchy frost. Mostly cloudy, with a low around 37. Chance of precipitation is 70%."
+      "detailed_forecast": "Rain likely before 10pm, then patchy frost. Mostly cloudy, with a low around 37. South southwest wind 5 to 16 mph, with gusts as high as 31 mph. Chance of precipitation is 70%."
     },
     {
       "name": "Monday",
@@ -131,6 +122,15 @@
       "precipitation_probability_pct": 52,
       "short_forecast": "Chance Light Rain",
       "detailed_forecast": "A chance of rain. Mostly cloudy, with a low around 37."
+    },
+    {
+      "name": "Christmas Day",
+      "start_time": "2026-12-25T06:00:00-08:00",
+      "end_time": "2026-12-25T18:00:00-08:00",
+      "temperature_f": 51,
+      "precipitation_probability_pct": 46,
+      "short_forecast": "Chance Light Rain",
+      "detailed_forecast": "A chance of rain before 5pm. Mostly cloudy, with a high near 51."
     }
   ]
 }
