@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:24:45.908128+00:00",
+  "generated_at": "2026-12-19T05:10:16.516271+00:00",
   "source": "California Data Exchange Center (CDEC), daily sensor 15",
   "reservoirs": [
     {
@@ -9,12 +9,8 @@
       "storage_af": 2342692.0,
       "change_1d_af": 421,
       "change_7d_af": 3179,
-      "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=SHA&SensorNums=15&dur_code=D&Start=2026-12-05&End=2026-12-19",
+      "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=SHA&SensorNums=15&dur_code=D&Start=2026-12-06&End=2026-12-20",
       "history": [
-        {
-          "observed_at": "20261205 0000",
-          "storage_af": 2332842.0
-        },
         {
           "observed_at": "20261206 0000",
           "storage_af": 2334938.0
@@ -75,12 +71,8 @@
       "storage_af": 1489441.0,
       "change_1d_af": -1131,
       "change_7d_af": 2524,
-      "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=ORO&SensorNums=15&dur_code=D&Start=2026-12-05&End=2026-12-19",
+      "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=ORO&SensorNums=15&dur_code=D&Start=2026-12-06&End=2026-12-20",
       "history": [
-        {
-          "observed_at": "20261205 0000",
-          "storage_af": 1484310.0
-        },
         {
           "observed_at": "20261206 0000",
           "storage_af": 1484656.0
@@ -141,12 +133,8 @@
       "storage_af": 378486.0,
       "change_1d_af": -924,
       "change_7d_af": -5732,
-      "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=FOL&SensorNums=15&dur_code=D&Start=2026-12-05&End=2026-12-19",
+      "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=FOL&SensorNums=15&dur_code=D&Start=2026-12-06&End=2026-12-20",
       "history": [
-        {
-          "observed_at": "20261205 0000",
-          "storage_af": 384085.0
-        },
         {
           "observed_at": "20261206 0000",
           "storage_af": 384886.0
