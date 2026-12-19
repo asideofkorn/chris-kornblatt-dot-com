@@ -1,253 +1,37 @@
 {
-  "generated_at": "2026-12-19T05:41:43.203576+00:00",
+  "generated_at": "2026-12-19T12:43:48.765991+00:00",
   "source": "California Data Exchange Center (CDEC) daily readings",
   "stations": [
     {
       "station_id": "SHA",
       "name": "Shasta Lake",
       "inflow_cfs": {
-        "status": "ok",
+        "status": "unavailable",
         "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=SHA&SensorNums=76&dur_code=D&Start=2026-12-05&End=2026-12-20",
-        "latest": {
-          "observed_at": "20261217 0000",
-          "value_cfs": 4806.0
-        },
-        "history": [
-          {
-            "observed_at": "20261205 0000",
-            "value_cfs": 4640.0
-          },
-          {
-            "observed_at": "20261206 0000",
-            "value_cfs": 4837.0
-          },
-          {
-            "observed_at": "20261207 0000",
-            "value_cfs": 4712.0
-          },
-          {
-            "observed_at": "20261208 0000",
-            "value_cfs": 4562.0
-          },
-          {
-            "observed_at": "20261209 0000",
-            "value_cfs": 4480.0
-          },
-          {
-            "observed_at": "20261210 0000",
-            "value_cfs": 4162.0
-          },
-          {
-            "observed_at": "20261211 0000",
-            "value_cfs": 4532.0
-          },
-          {
-            "observed_at": "20261212 0000",
-            "value_cfs": 3729.0
-          },
-          {
-            "observed_at": "20261213 0000",
-            "value_cfs": 3523.0
-          },
-          {
-            "observed_at": "20261214 0000",
-            "value_cfs": 3958.0
-          },
-          {
-            "observed_at": "20261216 0000",
-            "value_cfs": 3994.0
-          },
-          {
-            "observed_at": "20261217 0000",
-            "value_cfs": 4806.0
-          }
-        ]
+        "latest": null,
+        "history": []
       },
       "outflow_cfs": {
-        "status": "ok",
+        "status": "unavailable",
         "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=SHA&SensorNums=23&dur_code=D&Start=2026-12-05&End=2026-12-20",
-        "latest": {
-          "observed_at": "20261217 0000",
-          "value_cfs": 4450.0
-        },
-        "history": [
-          {
-            "observed_at": "20261205 0000",
-            "value_cfs": 3641.0
-          },
-          {
-            "observed_at": "20261206 0000",
-            "value_cfs": 3746.0
-          },
-          {
-            "observed_at": "20261207 0000",
-            "value_cfs": 3611.0
-          },
-          {
-            "observed_at": "20261208 0000",
-            "value_cfs": 4037.0
-          },
-          {
-            "observed_at": "20261209 0000",
-            "value_cfs": 3932.0
-          },
-          {
-            "observed_at": "20261210 0000",
-            "value_cfs": 3845.0
-          },
-          {
-            "observed_at": "20261211 0000",
-            "value_cfs": 3567.0
-          },
-          {
-            "observed_at": "20261212 0000",
-            "value_cfs": 3979.0
-          },
-          {
-            "observed_at": "20261213 0000",
-            "value_cfs": 3746.0
-          },
-          {
-            "observed_at": "20261214 0000",
-            "value_cfs": 3260.0
-          },
-          {
-            "observed_at": "20261216 0000",
-            "value_cfs": 3966.0
-          },
-          {
-            "observed_at": "20261217 0000",
-            "value_cfs": 4450.0
-          }
-        ]
+        "latest": null,
+        "history": []
       }
     },
     {
       "station_id": "ORO",
       "name": "Lake Oroville",
       "inflow_cfs": {
-        "status": "ok",
+        "status": "unavailable",
         "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=ORO&SensorNums=76&dur_code=D&Start=2026-12-05&End=2026-12-20",
-        "latest": {
-          "observed_at": "20261217 0000",
-          "value_cfs": 2246.0
-        },
-        "history": [
-          {
-            "observed_at": "20261205 0000",
-            "value_cfs": 3757.0
-          },
-          {
-            "observed_at": "20261206 0000",
-            "value_cfs": 3583.0
-          },
-          {
-            "observed_at": "20261207 0000",
-            "value_cfs": 3378.0
-          },
-          {
-            "observed_at": "20261208 0000",
-            "value_cfs": 2987.0
-          },
-          {
-            "observed_at": "20261209 0000",
-            "value_cfs": 3112.0
-          },
-          {
-            "observed_at": "20261210 0000",
-            "value_cfs": 3068.0
-          },
-          {
-            "observed_at": "20261211 0000",
-            "value_cfs": 1443.0
-          },
-          {
-            "observed_at": "20261212 0000",
-            "value_cfs": 2952.0
-          },
-          {
-            "observed_at": "20261213 0000",
-            "value_cfs": 2858.0
-          },
-          {
-            "observed_at": "20261214 0000",
-            "value_cfs": 2462.0
-          },
-          {
-            "observed_at": "20261215 0000",
-            "value_cfs": 1952.0
-          },
-          {
-            "observed_at": "20261216 0000",
-            "value_cfs": 2069.0
-          },
-          {
-            "observed_at": "20261217 0000",
-            "value_cfs": 2246.0
-          }
-        ]
+        "latest": null,
+        "history": []
       },
       "outflow_cfs": {
-        "status": "ok",
+        "status": "unavailable",
         "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=ORO&SensorNums=23&dur_code=D&Start=2026-12-05&End=2026-12-20",
-        "latest": {
-          "observed_at": "20261217 0000",
-          "value_cfs": 2804.0
-        },
-        "history": [
-          {
-            "observed_at": "20261205 0000",
-            "value_cfs": 3355.0
-          },
-          {
-            "observed_at": "20261206 0000",
-            "value_cfs": 3349.0
-          },
-          {
-            "observed_at": "20261207 0000",
-            "value_cfs": 3331.0
-          },
-          {
-            "observed_at": "20261208 0000",
-            "value_cfs": 3406.0
-          },
-          {
-            "observed_at": "20261209 0000",
-            "value_cfs": 2339.0
-          },
-          {
-            "observed_at": "20261210 0000",
-            "value_cfs": 2272.0
-          },
-          {
-            "observed_at": "20261211 0000",
-            "value_cfs": 697.0
-          },
-          {
-            "observed_at": "20261212 0000",
-            "value_cfs": 2112.0
-          },
-          {
-            "observed_at": "20261213 0000",
-            "value_cfs": 2104.0
-          },
-          {
-            "observed_at": "20261214 0000",
-            "value_cfs": 2084.0
-          },
-          {
-            "observed_at": "20261215 0000",
-            "value_cfs": 2376.0
-          },
-          {
-            "observed_at": "20261216 0000",
-            "value_cfs": 2449.0
-          },
-          {
-            "observed_at": "20261217 0000",
-            "value_cfs": 2804.0
-          }
-        ]
+        "latest": null,
+        "history": []
       }
     },
     {
@@ -257,8 +41,8 @@
         "status": "ok",
         "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=FOL&SensorNums=76&dur_code=D&Start=2026-12-05&End=2026-12-20",
         "latest": {
-          "observed_at": "20261217 0000",
-          "value_cfs": 910.0
+          "observed_at": "20261218 0000",
+          "value_cfs": 851.0
         },
         "history": [
           {
@@ -312,70 +96,18 @@
           {
             "observed_at": "20261217 0000",
             "value_cfs": 910.0
+          },
+          {
+            "observed_at": "20261218 0000",
+            "value_cfs": 851.0
           }
         ]
       },
       "outflow_cfs": {
-        "status": "ok",
-        "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=FOL&SensorNums=23&dur_code=D&Start=2026-12-05&End=2026-12-20",
-        "latest": {
-          "observed_at": "20261217 0000",
-          "value_cfs": 1367.0
-        },
-        "history": [
-          {
-            "observed_at": "20261205 0000",
-            "value_cfs": 1320.0
-          },
-          {
-            "observed_at": "20261206 0000",
-            "value_cfs": 873.0
-          },
-          {
-            "observed_at": "20261207 0000",
-            "value_cfs": 1475.0
-          },
-          {
-            "observed_at": "20261208 0000",
-            "value_cfs": 1006.0
-          },
-          {
-            "observed_at": "20261209 0000",
-            "value_cfs": 1498.0
-          },
-          {
-            "observed_at": "20261210 0000",
-            "value_cfs": 1346.0
-          },
-          {
-            "observed_at": "20261211 0000",
-            "value_cfs": 1307.0
-          },
-          {
-            "observed_at": "20261212 0000",
-            "value_cfs": 1468.0
-          },
-          {
-            "observed_at": "20261213 0000",
-            "value_cfs": 1479.0
-          },
-          {
-            "observed_at": "20261214 0000",
-            "value_cfs": 1300.0
-          },
-          {
-            "observed_at": "20261215 0000",
-            "value_cfs": 1288.0
-          },
-          {
-            "observed_at": "20261216 0000",
-            "value_cfs": 1297.0
-          },
-          {
-            "observed_at": "20261217 0000",
-            "value_cfs": 1367.0
-          }
-        ]
+        "status": "unavailable",
+        "latest": null,
+        "history": [],
+        "error": "Remote end closed connection without response"
       }
     }
   ]
