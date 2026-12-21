@@ -1,20 +1,11 @@
 {
-  "generated_at": "2026-12-20T21:54:28.512350+00:00",
-  "issued_at": "2026-12-20T21:49:51+00:00",
+  "generated_at": "2026-12-21T06:14:47.898880+00:00",
+  "issued_at": "2026-12-21T02:08:04+00:00",
   "updated_at": "2026-12-20T21:01:00+00:00",
   "location": "Sacramento, CA (representative point; not statewide)",
   "source": "National Weather Service",
   "source_url": "https://api.weather.gov/gridpoints/STO/41,68/forecast",
   "periods": [
-    {
-      "name": "This Afternoon",
-      "start_time": "2026-12-20T13:00:00-08:00",
-      "end_time": "2026-12-20T18:00:00-08:00",
-      "temperature_f": 58,
-      "precipitation_probability_pct": 96,
-      "short_forecast": "Light Rain",
-      "detailed_forecast": "Rain. Mostly cloudy. High near 58, with temperatures falling to around 55 in the afternoon. South wind around 16 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
-    },
     {
       "name": "Tonight",
       "start_time": "2026-12-20T18:00:00-08:00",
@@ -58,7 +49,7 @@
       "temperature_f": 30,
       "precipitation_probability_pct": 0,
       "short_forecast": "Widespread Frost",
-      "detailed_forecast": "Widespread frost after 11pm. Mostly clear, with a low around 30."
+      "detailed_forecast": "Widespread frost after 11pm. Mostly clear, with a low around 30. North northwest wind 1 to 5 mph."
     },
     {
       "name": "Wednesday",
@@ -131,6 +122,15 @@
       "precipitation_probability_pct": 74,
       "short_forecast": "Light Rain Likely",
       "detailed_forecast": "Rain likely. Mostly cloudy, with a low around 41."
+    },
+    {
+      "name": "Sunday",
+      "start_time": "2026-12-27T06:00:00-08:00",
+      "end_time": "2026-12-27T18:00:00-08:00",
+      "temperature_f": 56,
+      "precipitation_probability_pct": 16,
+      "short_forecast": "Slight Chance Light Rain then Partly Sunny",
+      "detailed_forecast": "A slight chance of rain before 10am. Partly sunny, with a high near 56."
     }
   ]
 }
