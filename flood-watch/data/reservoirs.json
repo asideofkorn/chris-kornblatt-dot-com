@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:30:12.499124+00:00",
+  "generated_at": "2026-12-23T13:46:29.667513+00:00",
   "source": "California Data Exchange Center (CDEC), daily sensor 15",
   "reservoirs": [
     {
@@ -67,10 +67,10 @@
     {
       "station_id": "ORO",
       "name": "Lake Oroville",
-      "observed_at": "20261221 0000",
-      "storage_af": 1486830.0,
-      "change_1d_af": -1392,
-      "change_7d_af": -5483,
+      "observed_at": "20261222 0000",
+      "storage_af": 1486568.0,
+      "change_1d_af": -262,
+      "change_7d_af": -4787,
       "source_url": "https://cdec.water.ca.gov/dynamicapp/req/CSVDataServlet?Stations=ORO&SensorNums=15&dur_code=D&Start=2026-12-10&End=2026-12-24",
       "history": [
         {
@@ -120,6 +120,10 @@
         {
           "observed_at": "20261221 0000",
           "storage_af": 1486830.0
+        },
+        {
+          "observed_at": "20261222 0000",
+          "storage_af": 1486568.0
         }
       ],
       "capacity_af": 3424753,
