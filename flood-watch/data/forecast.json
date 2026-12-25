@@ -1,46 +1,37 @@
 {
-  "generated_at": "2026-12-24T23:13:42.304048+00:00",
-  "issued_at": "2026-12-24T21:23:05+00:00",
-  "updated_at": "2026-12-24T21:01:16+00:00",
+  "generated_at": "2026-12-25T06:55:08.914093+00:00",
+  "issued_at": "2026-12-25T06:37:49+00:00",
+  "updated_at": "2026-12-25T06:31:46+00:00",
   "location": "Sacramento, CA (representative point; not statewide)",
   "source": "National Weather Service",
   "source_url": "https://api.weather.gov/gridpoints/STO/41,68/forecast",
   "periods": [
     {
-      "name": "This Afternoon",
-      "start_time": "2026-12-24T13:00:00-08:00",
-      "end_time": "2026-12-24T18:00:00-08:00",
-      "temperature_f": 52,
-      "precipitation_probability_pct": 4,
-      "short_forecast": "Mostly Cloudy",
-      "detailed_forecast": "Mostly cloudy. High near 52, with temperatures falling to around 50 in the afternoon. South southeast wind 7 to 13 mph, with gusts as high as 23 mph. New rainfall amounts less than a tenth of an inch possible."
-    },
-    {
       "name": "Tonight",
-      "start_time": "2026-12-24T18:00:00-08:00",
+      "start_time": "2026-12-24T22:00:00-08:00",
       "end_time": "2026-12-25T06:00:00-08:00",
       "temperature_f": 43,
       "precipitation_probability_pct": 99,
       "short_forecast": "Rain",
-      "detailed_forecast": "Rain between 7pm and 5am, then a chance of rain and patchy fog. Mostly cloudy, with a low around 43. South southeast wind 14 to 18 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
+      "detailed_forecast": "Rain. Cloudy. Low around 43, with temperatures rising to around 45 overnight. South southeast wind 14 to 18 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
     },
     {
       "name": "Christmas Day",
       "start_time": "2026-12-25T06:00:00-08:00",
       "end_time": "2026-12-25T18:00:00-08:00",
-      "temperature_f": 55,
-      "precipitation_probability_pct": 12,
-      "short_forecast": "Patchy Fog then Partly Sunny",
-      "detailed_forecast": "Patchy fog before 10am. Partly sunny. High near 55, with temperatures falling to around 52 in the afternoon. Southeast wind 3 to 12 mph, with gusts as high as 24 mph. New rainfall amounts less than a tenth of an inch possible."
+      "temperature_f": 56,
+      "precipitation_probability_pct": 8,
+      "short_forecast": "Partly Sunny",
+      "detailed_forecast": "Partly sunny. High near 56, with temperatures falling to around 52 in the afternoon. Southeast wind 2 to 12 mph, with gusts as high as 24 mph. New rainfall amounts less than a tenth of an inch possible."
     },
     {
       "name": "Friday Night",
       "start_time": "2026-12-25T18:00:00-08:00",
       "end_time": "2026-12-26T06:00:00-08:00",
       "temperature_f": 45,
-      "precipitation_probability_pct": 100,
-      "short_forecast": "Rain",
-      "detailed_forecast": "Rain after 11pm. Mostly cloudy, with a low around 45. East southeast wind 3 to 22 mph, with gusts as high as 38 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible."
+      "precipitation_probability_pct": 55,
+      "short_forecast": "Mostly Cloudy then Light Rain Likely",
+      "detailed_forecast": "Rain likely after midnight. Mostly cloudy. Low around 45, with temperatures rising to around 49 overnight. Southeast wind 2 to 21 mph, with gusts as high as 38 mph. Chance of precipitation is 60%. New rainfall amounts between a quarter and half of an inch possible."
     },
     {
       "name": "Saturday",
@@ -49,32 +40,32 @@
       "temperature_f": 55,
       "precipitation_probability_pct": 100,
       "short_forecast": "Showers And Thunderstorms",
-      "detailed_forecast": "Rain before 7am, then showers and thunderstorms between 7am and 1pm, then rain between 1pm and 4pm. Mostly cloudy, with a high near 55. South southeast wind 7 to 22 mph, with gusts as high as 38 mph. Chance of precipitation is 100%."
+      "detailed_forecast": "Rain before 7am, then showers and thunderstorms between 7am and 1pm, then a chance of rain between 1pm and 4pm. Mostly cloudy, with a high near 55. South southeast wind 7 to 21 mph, with gusts as high as 39 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible."
     },
     {
       "name": "Saturday Night",
       "start_time": "2026-12-26T18:00:00-08:00",
       "end_time": "2026-12-27T06:00:00-08:00",
       "temperature_f": 40,
-      "precipitation_probability_pct": 10,
-      "short_forecast": "Partly Cloudy then Patchy Fog",
-      "detailed_forecast": "Patchy fog between 1am and 4am. Partly cloudy, with a low around 40."
+      "precipitation_probability_pct": 11,
+      "short_forecast": "Partly Cloudy",
+      "detailed_forecast": "Partly cloudy, with a low around 40. Southeast wind 1 to 7 mph."
     },
     {
       "name": "Sunday",
       "start_time": "2026-12-27T06:00:00-08:00",
       "end_time": "2026-12-27T18:00:00-08:00",
-      "temperature_f": 54,
-      "precipitation_probability_pct": 1,
-      "short_forecast": "Partly Sunny",
-      "detailed_forecast": "Partly sunny, with a high near 54."
+      "temperature_f": 53,
+      "precipitation_probability_pct": 0,
+      "short_forecast": "Mostly Sunny",
+      "detailed_forecast": "Mostly sunny, with a high near 53."
     },
     {
       "name": "Sunday Night",
       "start_time": "2026-12-27T18:00:00-08:00",
       "end_time": "2026-12-28T06:00:00-08:00",
       "temperature_f": 40,
-      "precipitation_probability_pct": 35,
+      "precipitation_probability_pct": 32,
       "short_forecast": "Mostly Cloudy then Chance Light Rain",
       "detailed_forecast": "A chance of rain after 4am. Mostly cloudy, with a low around 40."
     },
@@ -82,19 +73,19 @@
       "name": "Monday",
       "start_time": "2026-12-28T06:00:00-08:00",
       "end_time": "2026-12-28T18:00:00-08:00",
-      "temperature_f": 54,
-      "precipitation_probability_pct": 67,
-      "short_forecast": "Light Rain Likely",
-      "detailed_forecast": "Rain likely. Mostly cloudy, with a high near 54."
+      "temperature_f": 53,
+      "precipitation_probability_pct": 78,
+      "short_forecast": "Light Rain",
+      "detailed_forecast": "Rain. Mostly cloudy, with a high near 53."
     },
     {
       "name": "Monday Night",
       "start_time": "2026-12-28T18:00:00-08:00",
       "end_time": "2026-12-29T06:00:00-08:00",
-      "temperature_f": 42,
-      "precipitation_probability_pct": 65,
-      "short_forecast": "Light Rain Likely",
-      "detailed_forecast": "Rain likely. Mostly cloudy, with a low around 42."
+      "temperature_f": 43,
+      "precipitation_probability_pct": 78,
+      "short_forecast": "Light Rain",
+      "detailed_forecast": "Rain. Mostly cloudy, with a low around 43."
     },
     {
       "name": "Tuesday",
@@ -102,24 +93,24 @@
       "end_time": "2026-12-29T18:00:00-08:00",
       "temperature_f": 54,
       "precipitation_probability_pct": 96,
-      "short_forecast": "Rain",
-      "detailed_forecast": "Rain. Cloudy, with a high near 54."
+      "short_forecast": "Light Rain then Showers And Thunderstorms",
+      "detailed_forecast": "Rain before 4pm, then showers and thunderstorms. Cloudy, with a high near 54."
     },
     {
       "name": "Tuesday Night",
       "start_time": "2026-12-29T18:00:00-08:00",
       "end_time": "2026-12-30T06:00:00-08:00",
       "temperature_f": 47,
-      "precipitation_probability_pct": 98,
-      "short_forecast": "Rain",
-      "detailed_forecast": "Rain. Cloudy, with a low around 47."
+      "precipitation_probability_pct": 100,
+      "short_forecast": "Showers And Thunderstorms then Rain",
+      "detailed_forecast": "Showers and thunderstorms before 10pm, then rain. Cloudy, with a low around 47."
     },
     {
       "name": "Wednesday",
       "start_time": "2026-12-30T06:00:00-08:00",
       "end_time": "2026-12-30T18:00:00-08:00",
       "temperature_f": 57,
-      "precipitation_probability_pct": 98,
+      "precipitation_probability_pct": 97,
       "short_forecast": "Rain",
       "detailed_forecast": "Rain. Cloudy, with a high near 57."
     },
@@ -131,6 +122,15 @@
       "precipitation_probability_pct": 91,
       "short_forecast": "Light Rain",
       "detailed_forecast": "Rain. Cloudy, with a low around 47."
+    },
+    {
+      "name": "Thursday",
+      "start_time": "2026-12-31T06:00:00-08:00",
+      "end_time": "2026-12-31T18:00:00-08:00",
+      "temperature_f": 57,
+      "precipitation_probability_pct": 91,
+      "short_forecast": "Light Rain",
+      "detailed_forecast": "Rain. Cloudy, with a high near 57."
     }
   ]
 }
